@@ -58,10 +58,10 @@ export function AssistantPanel({ onClose }: { onClose: () => void }) {
       <header>
         <h2>Tripwise Assistant</h2>
         <div>
-          <button type="button" className="secondary" onClick={startNewChat}>
+          <button data-novus-id="global-start-a-new-chat" type="button" className="secondary" onClick={startNewChat}>
             New chat
           </button>
-          <button type="button" className="secondary" onClick={onClose} aria-label="Close assistant">
+          <button data-novus-id="global-close-the-assistant" type="button" className="secondary" onClick={onClose} aria-label="Close assistant">
             ✕
           </button>
         </div>
@@ -101,7 +101,7 @@ export function AssistantPanel({ onClose }: { onClose: () => void }) {
           placeholder="Message the assistant"
           rows={2}
         />
-        <button type="submit" disabled={draft.trim() === "" || thinking}>
+        <button data-novus-id="global-send-message-to-the-assistant" type="submit" disabled={draft.trim() === "" || thinking}>
           Send
         </button>
       </form>

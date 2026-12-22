@@ -37,11 +37,11 @@ export function SignInPage() {
         <h1 id="sign-in-heading">Sign in to Tripwise</h1>
         <label>
           Email
-          <input type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} />
+          <input data-novus-id="sign-in-enter-sign-in-email" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} />
         </label>
         <label>
           Password
-          <input
+          <input data-novus-id="sign-in-enter-sign-in-password"
             type="password"
             autoComplete="current-password"
             value={password}
