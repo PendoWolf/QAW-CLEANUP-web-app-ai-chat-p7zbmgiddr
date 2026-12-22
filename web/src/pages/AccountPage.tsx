@@ -34,14 +34,14 @@ export function AccountPage() {
         <h2 id="profile-heading">Your profile</h2>
         <label>
           Name
-          <input value={name} onChange={(e) => setName(e.target.value)} />
+          <input data-novus-id="account-edit-profile-name" value={name} onChange={(e) => setName(e.target.value)} />
         </label>
         <label>
           Email
-          <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} />
+          <input data-novus-id="account-edit-profile-email" type="email" value={email} onChange={(e) => setEmail(e.target.value)} />
         </label>
         <p>Role: {user.role}</p>
-        <button type="submit" disabled={name.trim() === "" || email.trim() === "" || saving}>
+        <button data-novus-id="account-save-profile" type="submit" disabled={name.trim() === "" || email.trim() === "" || saving}>
           {saving ? "Saving…" : "Save profile"}
         </button>
         {message && <p>{message}</p>}

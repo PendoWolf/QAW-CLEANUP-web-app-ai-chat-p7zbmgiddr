@@ -34,7 +34,7 @@ export function AppLayout() {
               {user?.name} · {account?.name}
             </span>
             {!assistantOpen && (
-              <button type="button" onClick={() => setAssistantOpen(true)}>
+              <button data-novus-id="global-open-the-assistant" type="button" onClick={() => setAssistantOpen(true)}>
                 Ask the assistant
               </button>
             )}
